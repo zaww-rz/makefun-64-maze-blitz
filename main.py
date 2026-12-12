@@ -1,4 +1,5 @@
 """64-Maze Blitz — fastest exact solver (Python 3.13, stdlib only).
+Revision note: hybrid bit-parallel/list BFS, verified against fuzz cases.
 
 Reads the single batch file in $MAKEFUN_INPUT_DIR (default /input) and
 writes answers to the matching .out file in $MAKEFUN_OUTPUT_DIR
